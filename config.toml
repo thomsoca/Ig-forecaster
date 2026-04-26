@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.duckdb
+.write_test
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
